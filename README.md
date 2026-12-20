@@ -24,8 +24,8 @@ Her iki uygulama da Qt 5.15 veya Qt 6 ile uyumludur.
 ### 1. Bu repoyu klonla:
 
 ```bash
-git clone https://github.com/kenanozt1/Qt-DBus-Communication-Example.git
-cd Qt-DBus-Communication-Example
+git clone https://github.com/kenanozturkk/Qt-DBus-Session-Bus-Example.git
+cd Qt-DBus-Session-Bus-Example
 ```
 
 ### 2. Qt ile projeleri derle
@@ -77,7 +77,7 @@ qdbus org.example.dbus /message
 
 **Kenan Öztürk**  
 [Sivas Cumhuriyet Üniversitesi – Bilgisayar Mühendisliği]  
-GitHub: [@kenanozt1](https://github.com/kenanozt1)
+GitHub: [@kenanozturkk](https://github.com/kenanozturkk)
 
 ---
 
@@ -104,8 +104,8 @@ Both applications are compatible with Qt 5.15 or Qt 6.
 ## 🔧 Installation
 ### 1. Clone this repository:
 ```bash
-git clone https://github.com/kenanozt1/Qt-DBus-Communication-Example.git
-cd Qt-DBus-Communication-Example
+git clone https://github.com/kenanozturkk/Qt-DBus-Session-Bus-Example.git
+cd Qt-DBus-Session-Bus-Example
 ```
 ### 2. Compile the projects with Qt
 You can open each `*.pro` file with Qt Creator or compile from the terminal:
@@ -143,7 +143,7 @@ qdbus org.example.dbus /message
 ## 🧑‍💻 Developer
 **Kenan Öztürk**  
 [Sivas Cumhuriyet University - Computer Engineering]  
-GitHub: [@kenanozt1](https://github.com/kenanozt1)
+GitHub: [@kenanozturkk](https://github.com/kenanozturkk)
 
 ---
 ## 📄 License
